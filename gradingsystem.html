@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TransparED</title>
+    <style>
+    
+        table {
+        border: 2px solid #a94442;   
+        border-radius: 6px;          
+        padding: 10px;             
+        margin: 0px 0;              
+        background-color: #fff;    
+        height: 100px;
+        }
+    </style>
+    </head>
+
+    <body>
+
+        <center> 
+            <img src="logo.png" width="120" height="80">
+            <h2 style="text-align: center; font-family: 'Times New Roman', Times, serif; font-size: 24px; color: rgba(156, 54, 14, 0.87); margin-top: -3px; margin-bottom: 4px;">COLEGIO DE SAN GABRIEL ARCANGEL, INC.</h2>
+            <h4 style="text-align: center; font-family: 'Times New Roman', Times, serif; font-size: 18px; color: black; margin-top: 0px; margin-bottom: 0px;">Area E Brgy Fatima 1, Sapang Palay, San Jose del Monte, Philippines, 3023</h4>
+            <h3 style="text-align: center; font-family: 'Times New Roman', Times, serif; font-size: 24px; color: rgba(156, 54, 14, 0.87); margin-top: 0px; margin-bottom: 0px;">An Automated Grading System that shows Fairness and Transparency: </h3>
+        </center>
+
+        <center><hr width="1200" size="4" color="red"></center>
+
+        <br>
+
+        <form action="save_grades.php" method="POST">
+
+            <table border="0" align="center">
+                <tr>
+                   <th>Students Info And Subjects</th>
+                </tr>
+
+                <br>
+
+                <tr>
+                    <td><label for="student">Student Name:</label></td>
+                    <td><input type="text" name="student_name" id="student_id" style="width: 100%;" placeholder="Please Enter Full Name of Student" required></td>
+                </tr>
+
+                <tr>
+                    <td><label for="course">Course:</label></td>
+                    <td>
+                        <select name="course_id" value="1" id="course" style="width: 50%;">
+                            <option value="Select Course">Select Course</option>
+                            <option value="BSHM">BSHM</option>
+                            <option value="BSTM">BSTM</option>
+                            <option value="AB Psych">AB Psych</option>
+                            <option value="ABComm">ABComm</option>
+                            <option value="ABPolsci">ABPolsci</option>
+                            <option value="BSSW">BSSW</option>
+                            <option value="BPA">BPA</option>
+                            <option value="BSCE">BSCE</option>
+                            <option value="BSEE">BSEE</option>
+                            <option value="BSECE">BSECE</option>
+                            <option value="BSBio">BSBio</option>
+                            <option value="BSMid">BSMid</option>
+                            <option value="BSPharma">BSPharma</option>
+                            <option value="BSMedtech">BSMedtech</option>
+                            <option value="BSRadtech">BSRadtech</option>
+                            <option value="BSN">BSN</option>
+                            <option value="BEED">BEED</option>
+                            <option value="BSED major in English">BSED major in English</option>
+                            <option value="BSED major in Filipino">BSED major in Filipino</option>
+                            <option value="BSED major in Mathematics">BSED major in Mathematics</option>
+                            <option value="BSED major in Biological Science">BSED major in Biological Science</option>
+                            <option value="Bachelor of Physical Education">Bachelor of Physical Education</option>
+                            <option value="BSBA major in Management">BSBA major in Management</option>
+                            <option value="BSBA major in HRDM">BSBA major in HRDM</option>
+                            <option value="BSA">BSA</option>
+                            <option value="BSAIS">BSAIS</option>
+                            <option value="BSCA">BSCA</option>
+                            <option value="BSES">BSES</option>
+                            <option value="BSCrim">BSCrim</option>
+                            <option value="BSISM">BSISM</option>
+                            <option value="BLIS">BLIS</option>
+                            <option value="BSCS">BSCS</option>
+                            <option value="BSCpE">BSCpE</option>
+                            <option value="BSIT">BSIT</option>
+                            <option value="ACT">ACT</option>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="section">Section:</label></td>
+                    <td>
+                        <select name="section_name" value="1" id="section" style="width: 50;">
+                            <option value="Select Section">Select Section</option>
+                            <option value="Irregular">Irregular</option>
+                            <option value="1-1">1-1</option>
+                            <option value="1-2">1-2</option>
+                            <option value="1-3">1-3</option>
+                            <option value="1-4">1-4</option>
+                            <option value="1-5">1-5</option>
+                            <option value="1-6">1-6</option>
+                            <option value="2-1">2-1</option>
+                            <option value="2-2">2-2</option>
+                            <option value="2-3">2-3</option>
+                            <option value="2-4">2-4</option>
+                            <option value="2-5">2-5</option>
+                            <option value="2-6">2-6</option>
+                            <option value="3-1">3-1</option>
+                            <option value="3-2">3-2</option>
+                            <option value="3-3">3-3</option>
+                            <option value="3-4">3-4</option>
+                            <option value="4-1">4-1</option>
+                            <option value="4-2">4-2</option>
+                            <option value="4-3">4-3</option>
+                            <option value="4-4">4-4</option>
+                            <option value="5-1">5-1</option>
+                            <option value="5-2">5-2</option>
+                            <option value="5-3">5-3</option>
+                            <option value="5-4">5-4</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="subject">Subject:</label></td>
+                    <td><input type="text" name="subject_name" id="subject_id" style="width: 100%;" placeholder="Please Enter Subject Name" required></td>
+                </tr>
+            </table>
+
+            <br> <table border="0" width="70%" style="border-collapse:collapse; text-align:center;">
+                <tr>
+                    <th style="text-align: left;">Other Grades</th> 
+                    <th>Raw Score</th>
+                    <th>Max Score</th>
+                    <th>Weight(%)</th>
+                    <th>Total</th>
+                </tr>
+
+                <br>
+
+                <tr>
+                    <td style="text-align:left;">Attendance:</td>
+                    <td><input type="number" id="rawAttendance" name="attendance" value="0" style="width:70px;" oninput="computeTotal('Attendance'); computeSummary()"></td>
+                    <td>/<input type="number" id="maxAttendance" value="100" style="width:70px;" oninput="computeTotal('Attendance'); computeSummary()"></td>
+                    <td>x<input type="number" id="weightAttendance" value="10" style="width:70px;" oninput="computeTotal('Attendance'); computeSummary()">%</td>
+                    <td>=<input type="text" id="totalAttendance" style="width:70px;" readonly></td>
+                </tr>
+
+                <tr>
+                    <td style="text-align:left;">Quizzes:</td>
+                    <td><input type="number" id="rawQuizzes" name="quizzes" value="0" style="width:70px;" oninput="computeTotal('Quizzes'); computeSummary()"></td>
+                    <td>/<input type="number" id="maxQuizzes" value="100" style="width:70px;" oninput="computeTotal('Quizzes'); computeSummary()"></td>
+                    <td>x<input type="number" id="weightQuizzes" value="10" style="width:70px;" oninput="computeTotal('Quizzes'); computeSummary()">%</td>
+                    <td>=<input type="text" id="totalQuizzes" style="width:70px;" readonly></td>
+                </tr>
+
+                <tr>
+                    <td style="text-align:left;">Recitation:</td>
+                    <td><input type="number" id="rawRecitation" name="recitation" value="0" style="width:70px;" oninput="computeTotal('Recitation'); computeSummary()"></td>
+                    <td>/<input type="number" id="maxRecitation" value="100" style="width:70px;" oninput="computeTotal('Recitation'); computeSummary()"></td>
+                    <td>x<input type="number" id="weightRecitation" value="10" style="width:70px;" oninput="computeTotal('Recitation'); computeSummary()">%</td>
+                    <td>=<input type="text" id="totalRecitation" style="width:70px;" readonly></td>
+                </tr>
+
+                <tr>
+                    <td style="text-align:left;">Projects:</td>
+                    <td><input type="number" id="rawProjects" name="projects" value="0" style="width:70px;" oninput="computeTotal('Projects'); computeSummary()"></td>
+                    <td>/<input type="number" id="maxProjects" value="100" style="width:70px;" oninput="computeTotal('Projects'); computeSummary()"></td>
+                    <td>x<input type="number" id="weightProjects" value="10" style="width:70px;" oninput="computeTotal('Projects'); computeSummary()">%</td>
+                    <td>=<input type="text" id="totalProjects" style="width:70px;" readonly></td>
+                </tr>
+            </table>
+        
+
+            <script>
+            function computeTotal(category) {
+                let raw = parseFloat(document.getElementById('raw'+ category).value) || 0;
+                let max = parseFloat(document.getElementById('max' + category).value) || 100;
+                let weight = parseFloat(document.getElementById('weight' + category).value) || 0;
+
+                if (max <= 0) {
+                    document.getElementById('total' + category).value = '';
+                    return;
+                }
+                let total = (raw / max) * weight;
+                document.getElementById('total' + category).value = total.toFixed(2);
+            }
+            </script>
+
+            <br> <table border="0" width="70%" style="border-collapse:collapse; text-align:center;">
+            <tr>
+                <th style="text-align: left;">Major Examinations</th> 
+                <th>Raw Score</th>
+                <th>Max Score</th>
+                <th>Weight(%)</th>
+                <th>Total</th>
+            </tr>
+
+            <br>
+
+            <tr>
+                <td style="text-align:left;">Prelim:</td>
+                <td><input type="number" id="rawPrelim" name="prelim" value="0" style="width:70px;" oninput="computeExam('Prelim')"></td>
+                <td>/<input type="number" id="maxPrelim" value="100" style="width:70px;" oninput="computeExam('Prelim'); computeSummary()"></td>
+                 <td>x<input type="number" id="weightPrelim" value="15" style="width:70px;" oninput="computeExam('Prelim'); computeSummary()">%</td>
+                 <td>=<input type="text" id="totalPrelim" style="width:70px;" readonly></td>
+            </tr>
+
+            <tr>
+                <td style="text-align:left;">Midterms:</td>
+                <td><input type="number" id="rawMidterm" name="midterm" value="0" style="width:70px;" oninput="computeExam('Midterm')"></td>
+                <td>/<input type="number" id="maxMidterm" value="100" style="width:70px;" oninput="computeExam('Midterm'); computeSummary()"></td>
+                <td>x<input type="number" id="weightMidterm" value="15" style="width:70px;" oninput="computeExam('Midterm'); computeSummary()">%</td>
+                <td>=<input type="text" id="totalMidterm" style="width:70px;" readonly></td>
+            </tr>
+
+            <tr>
+                <td style="text-align:left;">Semi-Finals:</td>
+                <td><input type="number" id="rawSemiFinals" name="semifinal" value="0" style="width:70px;" oninput="computeExam('SemiFinals'); computeSummary()"></td>
+                <td>/<input type="number" id="maxSemiFinals" value="100" style="width:70px;" oninput="computeExam('SemiFinals'); computeSummary()"></td>
+                <td>x<input type="number" id="weightSemiFinals" value="15" style="width:70px;" oninput="computeExam('SemiFinals'); computeSummary()">%</td>
+                <td>=<input type="text" id="totalSemiFinals" style="width:70px;" readonly></td>
+            </tr>
+
+            <tr>
+                <td style="text-align:left;">Finals:</td>
+                <td><input type="number" id="rawFinals" name="final" value="0" style="width:70px;" oninput="computeExam('Finals'); computeSummary()"></td>
+                <td>/<input type="number" id="maxFinals" value="100" style="width:70px;" oninput="computeExam('Finals'); computeSummary()"></td>
+                <td>x<input type="number" id="weightFinals" value="15" style="width:70px;" oninput="computeExam('Finals'); computeSummary()">%</td>
+                <td>=<input type="text" id="totalFinals" style="width:70px;" readonly></td>
+            </tr>
+            
+                <script>
+                function computeExam(exam) {
+                    let raw = parseFloat(document.getElementById('raw'+ exam).value) || 0;
+                    let max = parseFloat(document.getElementById('max' + exam).value) || 100;
+                    let weight = parseFloat(document.getElementById('weight' + exam).value) || 0;
+
+                    if (max <= 0) {
+                    document.getElementById('total' + exam).value = '';
+                    return;
+                    }
+                    let total = (raw / max) * weight;
+                    document.getElementById('total' + exam).value = total.toFixed(2);
+                }
+                </script>
+            </table>
+
+            <br> <table border="0" width="50%" style="border-collapse:collapse; text-align:center;">
+            <tr>
+                 <th style="text-align: left;">Total Grade</th> 
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">Average Final Grade:</td>
+                <td><input type="text" id="averageGrade" name="averageGrade" style="width: 70px;" readonly></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">Numerical Grade:</td>
+                <td><input type="text" id="numericalGrade" name="numericalGrade" style="width: 70px;" readonly></td>
+            </tr>
+
+            <tr>
+                <td style="text-align: center;">Remarks:</td>
+                <td><input type="text" id="remark" name="remark" style="width: 70px;" readonly></td>
+            </tr>
+
+                <script>
+                function computeSummary() {
+                    let components = ['Attendance','Quizzes','Recitation','Projects','Prelim','Midterm','SemiFinals','Finals'];
+
+                    let sum=0
+                    let count=0
+
+                    components.forEach( c => {
+                        let el = document.getElementById('total' + c);
+                        if (el && el.value !== '') {
+                           let val = parseFloat(el.value);
+                           if (!isNaN(val)) {
+                            sum += val;
+                            count++;
+                           }
+                        }
+                    });
+
+                    if (count < components.length) {
+                        document.getElementById('averageGrade').value = '';
+                        document.getElementById('numericalGrade').value = '';
+                        document.getElementById('remark').value = '';
+                        return;
+                    }
+
+                    let average = sum;
+                    document.getElementById('averageGrade').value = average.toFixed(2);
+
+                    let numerical;
+                    if (average >= 97) numerical = 1.0;
+                    else if (average >= 94) numerical = 1.25;
+                    else if (average >= 91) numerical = 1.5;
+                    else if (average >= 88) numerical = 1.75;
+                    else if (average >= 85) numerical = 2.0;
+                    else if (average >= 82) numerical = 2.25;
+                    else if (average >= 79) numerical = 2.5;
+                    else if (average >= 76) numerical = 2.75;
+                    else if (average >= 75) numerical = 3.0;
+                    else numerical = 5.0;
+
+                    document.getElementById('numericalGrade').value = numerical;
+                    document.getElementById('remark').value = (numerical <= 3.0) ? "Passed" : "Failed";
+                }
+                </script>
+            </table>
+
+            <button type="submit">Save Grades</button>
+            <button type="reset">Clear Grades</button>
+
+        </form>
+    </body>
+</html>
